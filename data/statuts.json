@@ -74,7 +74,7 @@
         "renonciation_explicite_a_la_demande_d_un_creancier",
         "dettes_nees_avant_15_05_2022"
       ],
-      "responsabilite_note_contenu_visible": "À mentionner explicitement dans le texte visible (pas seulement dans les données): les banques exigent quasi-systématiquement la renonciation à cette protection pour accorder un crédit professionnel — cas d'usage le plus fréquent en pratique.",
+      "responsabilite_note_contenu_visible": "Les banques demandent presque toujours de renoncer à cette protection (sur un bien précis ou sur tout le patrimoine) pour accorder un crédit professionnel.",
       "protection_sociale": "SSI (aligné régime général depuis 2020)",
       "cout_creation_moyen": 0,
       "comptabilite_obligatoire": "simplifiee"
@@ -95,7 +95,7 @@
         "renonciation_explicite_a_la_demande_d_un_creancier",
         "dettes_nees_avant_15_05_2022"
       ],
-      "responsabilite_note_contenu_visible": "Même nuance que auto-entrepreneur: renonciation quasi-systématique exigée par les banques pour un prêt pro.",
+      "responsabilite_note_contenu_visible": "Les banques demandent presque toujours de renoncer à cette protection (sur un bien précis ou sur tout le patrimoine) pour accorder un crédit professionnel.",
       "protection_sociale": "SSI",
       "cout_creation_moyen": 0,
       "comptabilite_obligatoire": "reelle"

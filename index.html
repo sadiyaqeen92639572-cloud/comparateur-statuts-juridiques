@@ -826,7 +826,7 @@ function calculerSociete(statut, params, constantes) {
   const {
     ca,
     charges_exploitation = 0,
-    remuneration_gerant = 0,
+    remuneration_gerant: remuneration_demandee = 0,
     tmi = 0.30,
     dividendes_verses = 0
   } = params;
@@ -846,6 +846,11 @@ function calculerSociete(statut, params, constantes) {
   const tauxChargesSalariales = statut.taux_charges_salariales_president
     || statut.taux_charges_salariales_gerant_minoritaire
     || 0.21;
+
+  // Plafond : la société ne verse pas plus que (CA - charges). Même garde-fou que lib/calc-engine.js.
+  const disponible = Math.max(0, ca - charges_exploitation);
+  const coutParEuroBrut = 1 + (estAssimileSalarie ? tauxChargesPatronales : tauxChargesTns);
+  const remuneration_gerant = Math.min(remuneration_demandee, disponible / coutParEuroBrut);
 
   const cotisations_patronales_gerant = estAssimileSalarie ? remuneration_gerant * tauxChargesPatronales : 0;
   const cotisations_salariales_gerant = estAssimileSalarie
